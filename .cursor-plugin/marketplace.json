@@ -1,0 +1,18 @@
+{
+  "name": "apisign",
+  "owner": {
+    "name": "APISign",
+    "url": "https://apisign.io"
+  },
+  "metadata": {
+    "description": "E-signature and contract templates for AI agents, over a hosted MCP server.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apisign",
+      "source": "./plugins/apisign",
+      "description": "Send documents for legally binding e-signature and manage the reusable templates behind them."
+    }
+  ]
+}

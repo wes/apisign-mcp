@@ -1,0 +1,24 @@
+{
+  "name": "apisign",
+  "displayName": "APISign",
+  "version": "1.0.0",
+  "description": "Send documents for legally binding e-signature and manage the reusable templates behind them. Hosted MCP server; needs a free APISign API key.",
+  "author": {
+    "name": "APISign",
+    "url": "https://apisign.io"
+  },
+  "homepage": "https://apisign.io/docs/api/mcp?ref=cursor",
+  "repository": "https://github.com/wes/apisign-mcp",
+  "license": "MIT",
+  "keywords": [
+    "e-signature",
+    "esignature",
+    "contracts",
+    "documents",
+    "signing",
+    "templates",
+    "legal",
+    "agreements"
+  ],
+  "logo": "assets/logo.svg"
+}

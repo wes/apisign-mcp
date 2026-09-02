@@ -1,0 +1,42 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.apisign/apisign",
+  "title": "APISign",
+  "description": "Send documents for legally binding e-signature and manage the reusable templates behind them.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apisign.io/docs/api/mcp?ref=mcp-registry",
+  "repository": {
+    "url": "https://github.com/wes/apisign-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://apisign.io/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    },
+    {
+      "src": "https://apisign.io/android-chrome-512x512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://apisign.io/mcp",
+      "headers": [
+        {
+          "name": "x-api-key",
+          "description": "APISign API key, created under Dashboard > Account > API Keys. A Read Only key exposes only the lookup tools; a Read & Write key exposes all of them.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

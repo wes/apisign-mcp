@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "apisign": {
+      "type": "streamable-http",
+      "url": "https://apisign.io/mcp",
+      "headers": {
+        "x-api-key": "YOUR_APISIGN_API_KEY"
+      }
+    }
+  }
+}
