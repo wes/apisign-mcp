@@ -1,4 +1,6 @@
 # APISign MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-wes-apisign-mcp-5348ac33/badge.svg)](https://www.tensorblock.co/mcp/servers/github-wes-apisign-mcp-5348ac33)
+
 
 Send documents out for legally binding e-signature, and manage the templates
 they come from, directly from an AI agent.
